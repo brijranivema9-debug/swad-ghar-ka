@@ -1,0 +1,6 @@
+{
+  "name": "FOOD HUB",
+  "description": "Delicious food, delivered fresh. Order wood-fired pizza, smash burgers, artisanal sandwiches, pasta, Chinese cuisine, desserts, and chilled drinks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
